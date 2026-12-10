@@ -20,7 +20,7 @@ encounters:
     xpEach: 700
     xpTotal: 700
   - encounter: Goon Ballon
-    cr: 1/8
+    cr: 0.125
     quantity: 2
     xpEach: 25
     xpTotal: 50
