@@ -29,6 +29,7 @@ export default defineConfig({
 			components: {
 				PageTitle: './src/components/PageTitleOverride.astro',
 				MarkdownContent: './src/components/MarkdownContentOverride.astro',
+				Pagination: './src/components/PaginationOverride.astro',
 			},
 			head: [
 				{
